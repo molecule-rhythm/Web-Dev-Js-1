@@ -1,22 +1,25 @@
 {
-  "name": "tutorial",
-  "version": "0.1.0",
+  "name": "tutorial-monorepo",
   "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:app1": "cd apps/app1 && npm run dev",
+    "dev:app2": "cd apps/app2 && npm run dev",
+    "dev:app3": "cd apps/app3 && npm run dev",
+    "dev:app4": "cd apps/app4 && npm run dev"
+  },
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.8.0",
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^13.5.0",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
-  },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
   },
   "eslintConfig": {
     "extends": [

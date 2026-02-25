@@ -1,10 +1,12 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-
-function Greeting() {
-  return <h2>My First Component</h2>;
-}
+import App from './App.jsx';
+import './index.css';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
-root.render(<Greeting />);
+root.render(
+	<React.StrictMode>
+		<App />
+	</React.StrictMode>
+);
