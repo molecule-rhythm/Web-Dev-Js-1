@@ -1,7 +1,10 @@
 {
-  "name": "tutorial",
-  "version": "0.1.0",
+  "name": "frontend-practice-monorepo",
+  "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.8.0",
@@ -16,12 +19,10 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app"
-    ]
+    "eject": "react-scripts eject",
+    "dev": "npm start",
+    "apps:dev": "npm run --ws --if-present dev",
+    "apps:build": "npm run --ws --if-present build"
   },
   "browserslist": {
     "production": [
